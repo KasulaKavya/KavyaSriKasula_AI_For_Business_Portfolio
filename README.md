@@ -26,10 +26,10 @@ Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 
 # Link to the Project Notebooks:<br>
-Chapter 1: Machine Learning Review: PDF attached
-Chapter 3: Classification: https://colab.research.google.com/drive/1Vvbg_lYnWe-_sx2wwLHQ34FWEnKXZWaW?usp=sharing
-Chapter 5: Support Vector Machines: https://colab.research.google.com/drive/1UnUKBwIqH8Z2-cgfKoxIkpjiVl23ycsz?usp=sharing
-Chapter 6: Decision Trees: https://colab.research.google.com/drive/1supiSB6KrkZhJsR_N6SYKgdVa4CM8jNH?usp=sharing
-Chapter 8: Dimensionality Reduction: https://colab.research.google.com/drive/1jTHes3Y2JQHlkAEbbWIhjOUWaxLY10M3?usp=sharing
-Chapter 10: Artificial Neural Networks: https://colab.research.google.com/drive/1HsNUflPVHDDZGM8BTncDZ7ajl3iaIcAk?usp=sharing
-Chapter 16: Natural Language Processing: https://colab.research.google.com/drive/1sL39FvSQvo0D_fqCrGT3eVAVKHsznUBx#scrollTo=70e9a285
+Chapter 1: Machine Learning Review: PDF attached<br>
+Chapter 3: Classification: https://colab.research.google.com/drive/1Vvbg_lYnWe-_sx2wwLHQ34FWEnKXZWaW?usp=sharing<br>
+Chapter 5: Support Vector Machines: https://colab.research.google.com/drive/1UnUKBwIqH8Z2-cgfKoxIkpjiVl23ycsz?usp=sharing<br>
+Chapter 6: Decision Trees: https://colab.research.google.com/drive/1supiSB6KrkZhJsR_N6SYKgdVa4CM8jNH?usp=sharing<br>
+Chapter 8: Dimensionality Reduction: https://colab.research.google.com/drive/1jTHes3Y2JQHlkAEbbWIhjOUWaxLY10M3?usp=sharing<br>
+Chapter 10: Artificial Neural Networks: https://colab.research.google.com/drive/1HsNUflPVHDDZGM8BTncDZ7ajl3iaIcAk?usp=sharing<br>
+Chapter 16: Natural Language Processing: https://colab.research.google.com/drive/1sL39FvSQvo0D_fqCrGT3eVAVKHsznUBx#scrollTo=70e9a285<br>
